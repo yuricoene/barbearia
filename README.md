@@ -1,7 +1,7 @@
-# barbearia
+# Barbearia
 Sistema web para barbearia: agendamento online de horários, cadastro de clientes e barbeiros e controle de serviços.
 
-# workspace
+# Workspace
 
 <p align="left">
 <a href="https://miro.com/welcomeonboard/N0laVjJjblhLRmxwTGtPTWNGMHFuZWpiL3J2cW04QWdjL3hxRHg0bTFISnhlOVYrTDJvUXZ3cEFGRWd5ODJ2bno0Z2R3MWZ3L0JlVStjUEFSM3ZrMWNEL21SajV3VU00VGlkUlMyeVlMU2RIOWsrNFJaaUEzUEZ1ZXp0MUVVbUhBS2NFMDFkcUNFSnM0d3FEN050ekl3PT0hdjE=?share_link_id=94135525913">
